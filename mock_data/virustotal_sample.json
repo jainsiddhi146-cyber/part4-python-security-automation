@@ -1,0 +1,11 @@
+{
+    "data": {
+        "attributes": {
+            "last_analysis_stats": {
+                "malicious": 0,
+                "harmless": 90
+            },
+            "last_analysis_date": 1755302400
+        }
+    }
+}

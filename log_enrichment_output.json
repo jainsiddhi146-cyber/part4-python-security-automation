@@ -1,0 +1,50 @@
+{
+    "1.1.1.1": {
+        "ip_api": {
+            "country": "Australia",
+            "isp": "Cloudflare, Inc",
+            "hosting": true,
+            "proxy": false,
+            "mobile": false
+        },
+        "virustotal": {
+            "error": "Invalid VirusTotal API key"
+        }
+    },
+    "185.199.108.153": {
+        "ip_api": {
+            "country": "United States",
+            "isp": "Fastly, Inc.",
+            "hosting": true,
+            "proxy": true,
+            "mobile": false
+        },
+        "virustotal": {
+            "error": "Invalid VirusTotal API key"
+        }
+    },
+    "45.33.32.156": {
+        "ip_api": {
+            "country": "United States",
+            "isp": "Akamai Technologies, Inc.",
+            "hosting": true,
+            "proxy": false,
+            "mobile": false
+        },
+        "virustotal": {
+            "error": "Invalid VirusTotal API key"
+        }
+    },
+    "8.8.8.8": {
+        "ip_api": {
+            "country": "United States",
+            "isp": "Google LLC",
+            "hosting": true,
+            "proxy": false,
+            "mobile": false
+        },
+        "virustotal": {
+            "error": "Invalid VirusTotal API key"
+        }
+    }
+}
