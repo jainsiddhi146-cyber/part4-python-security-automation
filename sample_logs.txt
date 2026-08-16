@@ -1,0 +1,5 @@
+Aug 16 09:10:21 firewall kernel: SRC=8.8.8.8 DST=192.168.1.10 ACTION=ACCEPT
+Aug 16 09:11:05 firewall kernel: SRC=1.1.1.1 DST=10.0.0.5 ACTION=DROP
+Aug 16 09:12:43 sshd: Failed password for invalid user admin from 45.33.32.156 port 51234
+Aug 16 09:13:17 firewall kernel: SRC=192.168.1.20 DST=172.16.0.10 ACTION=ACCEPT
+Aug 16 09:14:52 sshd: Failed password for root from 185.199.108.153 port 42311
